@@ -1,0 +1,653 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Unna", serif;
+  min-height: 100vh;
+  background-image: linear-gradient(to bottom, #c2bfbf, #352e28);
+  background-attachment: fixed;
+  background-repeat: no-repeat;
+  color: white;
+}
+
+/*  NAV  */
+header {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px 0;
+  position: relative;
+  background-color: #352e28;
+}
+
+header::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("wood.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: relative;
+  z-index: 1;
+}
+
+.menu-icon {
+  display: none;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  position: relative;
+  z-index: 0;
+}
+
+.nav-links {
+  display: flex;
+  gap: 42px;
+  list-style: none;
+}
+
+.nav-links a {
+  color: white;
+  text-decoration: none;
+  font-size: 24px;
+}
+
+/*  Hero section  */
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 20px 0 50px 0;
+  width: 100%;
+  gap: 40px;
+  min-height: 244px;
+  background-color: #352e28;
+  position: relative;
+  z-index: 0;
+}
+
+.hero * {
+  position: relative;
+  z-index: 1;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("wood.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.hero h1 {
+  font-family: "kalam", cursive;
+  font-size: 70px;
+  margin-bottom: 10px;
+}
+
+.hero h2 {
+  font-size: 24px;
+}
+
+#logo {
+  height: 200px;
+  margin-top: 55px;
+  object-fit: contain;
+}
+
+.hero-video {
+  position: relative;
+  height: 100;
+  overflow: hidden;
+  width: 100%;
+  height: 300px;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-video video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.opening {
+  background: linear-gradient(180deg, #B76A2A 0%, #8E4D14 100%);
+  color: white;
+  backdrop-filter: blur(20px);
+  height: 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 40px 0;
+  text-align: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  width: 100%;
+
+  box-shadow:
+    inset 0 10px 20px rgba(0, 0, 0, 0.3),
+    0 4px 15px rgba(0, 0, 0, 0.4);
+  border-bottom: 4px solid #E7C27A;
+  letter-spacing: 1px;
+  font-weight: 600;
+}
+
+.opening h1 {
+  font-size: 32px;
+  font-family: "Unna", serif;
+}
+
+.velkommen {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 0;
+  position: relative;
+  z-index: 0;
+}
+
+.velkommen::before,
+.event::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("wood.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.content-wrapper {
+  max-width: 1280px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+  position: relative;
+  z-index: 1;
+}
+
+.reverse {
+  flex-direction: row-reverse;
+}
+
+.img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 6px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.text-block {
+  max-width: 550px;
+  text-align: center;
+  color: white;
+}
+
+.text-block h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.text-block p {
+  font-size: 18px;
+  line-height: 1.4;
+  margin-bottom: 25px;
+}
+
+/* Main */
+.main-sortiment {
+  padding: 40px 0;
+  text-align: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  box-sizing: border-box;
+  position: relative;
+  z-index: 0;
+}
+
+.main-sortiment:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("wood.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.main-sortiment-h2 {
+  font-family: "Kalam", cursive;
+  font-weight: 700;
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+#main-p {
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  font-family: "Unna", serif;
+  font-weight: 400;
+  font-size: 20px;
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.main-produkter {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1440px;
+  gap: 40px;
+  margin: 30px 60px;
+}
+
+.main-produkt {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 1280px;
+  width: calc(25% - 40px);
+
+  min-width: 240px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  box-sizing: border-box;
+}
+
+.main-produkt-img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+#button {
+  width: 200px;
+  height: 40px;
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(12px);
+  color: #46403E;
+  border-radius: 8px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow:
+    0 0 20px rgba(70, 64, 62, 0.20) inset,
+    0 4px 12px rgba(0, 0, 0, 0.10);
+  /* blød ydre dybde */
+  font-weight: 700;
+  font-size: 24px;
+  font-family: "Unna", serif;
+}
+
+#button:hover {
+  box-shadow:
+    0 6px 18px rgba(0, 0, 0, 0.22);
+  transform: translateY(-2px);
+}
+
+.cheers-wrapper {
+  position: relative;
+  max-width: 1440px;
+  padding: 0 4%;
+  margin: 0 auto;
+  box-sizing: border-box;
+  overflow: visible;
+  z-index: 1;
+}
+
+.cheers-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("wood.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;   
+  z-index: -1;    
+}
+
+.main-centered-image {
+  display: block;
+  margin: 0 auto 0;
+  width: 100%;
+  max-width: 1280px;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  z-index: 2; 
+}
+
+.main-h3 {
+  font-size: 26px;
+  margin-bottom: 10px;
+}
+
+.wood-wrapper {
+  position: relative;
+  max-width: 1440px; /* wood fylder denne */
+  margin: 0 auto; /* centrer wood */
+  z-index: 0;
+}
+
+.wood-wrapper::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("wood.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.12; /* juster efter smag */
+  z-index: -1;
+}
+
+.main-collage {
+  display: flex;
+  justify-content: space-between;
+  column-gap: 16px;
+  max-width: 1280px; /* collagen holder sin bredde */
+  margin: 0 auto; /* centrer collagen inde i wood */
+  position: relative;
+  z-index: 1;
+}
+
+.main-collage-img {
+  display: flex;
+  flex-direction: column;
+  width: 305px;
+  height: auto;
+  display: block;
+  margin: 16px 0;
+  break-inside: avoid;
+  border-radius: 5px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+  z-index: 1; 
+}
+
+.main-collage img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.6);
+}
+
+/* End Main */
+
+/* Sektion Footer */
+footer {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.about-us {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px 0;
+  position: relative;
+  z-index: 0;
+}
+
+.about-us::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("wood.png");
+  opacity: 0.3;
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.about-us img {
+  width: 100%;
+  max-width: 550px;
+  border-radius: 6px;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+}
+
+.footer {
+  background-color: #352e28;
+  color: white;
+  padding: 40px 20px;
+  font-family: "Unna", serif;
+  position: relative;
+}
+
+.footer::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("wood.png");
+  background-size: cover;
+  background-position: center;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.footer-container {
+  max-width: 1280px;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+}
+
+.footer-left .social-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  color: white;
+  font-size: 20px;
+  text-decoration: none;
+}
+
+.social-icon {
+  width: 120px;
+  height: auto;
+  filter: invert(100%);
+  transition: transform 0.3s;
+}
+
+.social-link:hover .social-icon {
+  transform: scale(1.15);
+}
+
+.social-link:hover span {
+  color: #d4a053;
+}
+
+.footer-logo {
+  height: 220px;
+  object-fit: contain;
+}
+
+.footer-right {
+  text-align: right;
+}
+
+.footer-right h3 {
+  margin-bottom: 10px;
+  font-size: 24px;
+  color: #d4a053;
+}
+
+.footer-right a {
+  font-size: 20px;
+  color: white;
+  text-decoration: none;
+}
+
+.footer-right a:hover {
+  color: #d4a053;
+}
+
+
+@media (max-width: 768px) {
+
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .footer-right {
+    text-align: center;
+  }
+
+  .container {
+    max-width: auto;
+  }
+
+  header {
+    flex-direction: column;
+    padding: 20px 4%;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  .hero {
+    flex-direction: column;
+    padding: 40px 0;
+    gap: 20px;
+  }
+
+  .hero h1 {
+    font-size: 40px;
+  }
+
+  .hero h2 {
+    font-size: 20px;
+  }
+
+  .hero img {
+    width: 120px;
+    padding: 6px;
+  }
+
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  .reverse {
+    flex-direction: column;
+  }
+
+  .text-block h1 {
+    font-size: 28px;
+  }
+
+  .text-block p {
+    font-size: 16px;
+  }
+
+  /* mainn */
+  .main-sortiment {
+    padding: 40px 20px;
+    max-width: autopx;
+  }
+
+  .main-sortiment-h2 {
+    font-size: 24px;
+  }
+
+  #main-p {
+    font-size: 16px;
+  }
+
+  .main-h3 {
+    font-size: 22px;
+  }
+
+  .main-button {
+    width: 120px;
+    font-size: 16px;
+  }
+
+  .main-produkt {
+    width: 100%;
+    /* 1 i en række */
+  }
+
+  .main-produkt-img {
+    width: 70%;
+  }
+}
+
+/* Ekstra lille mobil */
+@media (max-width: 480px) {
+  .hero h1 {
+    font-size: 32px;
+  }
+
+  .hero h2 {
+    font-size: 18px;
+  }
+
+  .hero img {
+    width: 100px;
+  }
+
+  .nav-links {
+    display: none;
+    /* Skjul menuen */
+  }
+
+  .menu-icon {
+    display: block;
+    /* Vis burger icon */
+    cursor: pointer;
+  }
+
+
+}
